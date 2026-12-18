@@ -29,6 +29,7 @@ public class Main {
         long[] temples = new long[n];
         try {
             for (int i = 0; i < n; i++) {
+
                 temples[i] = Long.parseLong(values[i].trim());
                 if (temples[i] < 0) {
                     throw new NumberFormatException();
