@@ -7,7 +7,6 @@ public class Main {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
-
         // لیست می‌تواند در چند خط باشد؛ براکت بسته پایان ورودی است.
         StringBuilder input = new StringBuilder();
         while (sc.hasNextLine()) {
